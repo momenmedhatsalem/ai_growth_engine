@@ -1,0 +1,277 @@
+{
+  "actions": [],
+  "autoname": "naming_series:",
+  "creation": "2026-04-06 00:00:00",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "naming_series",
+    "section_campaign_ref",
+    "campaign",
+    "campaign_name",
+    "platform",
+    "account_id",
+    "section_current_performance",
+    "current_spend_try",
+    "current_spend_mad",
+    "current_roas",
+    "current_cpa_mad",
+    "column_break_recommended",
+    "recommended_spend_try",
+    "recommended_spend_mad",
+    "budget_increase_pct",
+    "section_creative_copy",
+    "best_creative_url",
+    "best_creative_type",
+    "column_break_copy",
+    "best_headline",
+    "best_body_copy",
+    "best_cta",
+    "section_targeting",
+    "target_audience",
+    "city_performance",
+    "age_gender_breakdown",
+    "section_actions",
+    "action_items",
+    "section_workflow",
+    "brief_status",
+    "assigned_to",
+    "column_break_workflow",
+    "created_date",
+    "approved_date",
+    "completed_date",
+    "section_notes",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Series",
+      "options": "SB-.YYYY.-.#####",
+      "default": "SB-.YYYY.-.#####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "section_campaign_ref",
+      "fieldtype": "Section Break",
+      "label": "Campaign Reference"
+    },
+    {
+      "fieldname": "campaign",
+      "fieldtype": "Link",
+      "label": "Campaign",
+      "options": "Campaign Performance",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "campaign_name",
+      "fieldtype": "Data",
+      "label": "Campaign Name",
+      "fetch_from": "campaign.campaign_name",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "platform",
+      "fieldtype": "Data",
+      "label": "Platform",
+      "fetch_from": "campaign.platform",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "account_id",
+      "fieldtype": "Data",
+      "label": "Account ID",
+      "fetch_from": "campaign.account_id",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_current_performance",
+      "fieldtype": "Section Break",
+      "label": "Current Performance"
+    },
+    {
+      "fieldname": "current_spend_try",
+      "fieldtype": "Currency",
+      "label": "Current Daily Spend (TRY)"
+    },
+    {
+      "fieldname": "current_spend_mad",
+      "fieldtype": "Currency",
+      "label": "Current Daily Spend (MAD)",
+      "read_only": 1
+    },
+    {
+      "fieldname": "current_roas",
+      "fieldtype": "Float",
+      "label": "Current ROAS",
+      "bold": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "current_cpa_mad",
+      "fieldtype": "Currency",
+      "label": "Current CPA (MAD)"
+    },
+    {
+      "fieldname": "column_break_recommended",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "recommended_spend_try",
+      "fieldtype": "Currency",
+      "label": "Recommended Daily Spend (TRY)"
+    },
+    {
+      "fieldname": "recommended_spend_mad",
+      "fieldtype": "Currency",
+      "label": "Recommended Daily Spend (MAD)",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "budget_increase_pct",
+      "fieldtype": "Percent",
+      "label": "Budget Increase %",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_creative_copy",
+      "fieldtype": "Section Break",
+      "label": "Best Creative & Copy"
+    },
+    {
+      "fieldname": "best_creative_url",
+      "fieldtype": "Data",
+      "label": "Best Creative URL"
+    },
+    {
+      "fieldname": "best_creative_type",
+      "fieldtype": "Select",
+      "label": "Creative Type",
+      "options": "\nImage\nVideo\nCarousel\nUGC"
+    },
+    {
+      "fieldname": "column_break_copy",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "best_headline",
+      "fieldtype": "Data",
+      "label": "Best Headline"
+    },
+    {
+      "fieldname": "best_body_copy",
+      "fieldtype": "Small Text",
+      "label": "Best Body Copy"
+    },
+    {
+      "fieldname": "best_cta",
+      "fieldtype": "Data",
+      "label": "Best CTA"
+    },
+    {
+      "fieldname": "section_targeting",
+      "fieldtype": "Section Break",
+      "label": "Targeting"
+    },
+    {
+      "fieldname": "target_audience",
+      "fieldtype": "Small Text",
+      "label": "Target Audience Details"
+    },
+    {
+      "fieldname": "city_performance",
+      "fieldtype": "Small Text",
+      "label": "City Performance Breakdown"
+    },
+    {
+      "fieldname": "age_gender_breakdown",
+      "fieldtype": "Small Text",
+      "label": "Age/Gender Breakdown"
+    },
+    {
+      "fieldname": "section_actions",
+      "fieldtype": "Section Break",
+      "label": "Action Items"
+    },
+    {
+      "fieldname": "action_items",
+      "fieldtype": "Table",
+      "label": "Action Items",
+      "options": "Scaling Brief Action"
+    },
+    {
+      "fieldname": "section_workflow",
+      "fieldtype": "Section Break",
+      "label": "Workflow"
+    },
+    {
+      "fieldname": "brief_status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Draft\nIn Review\nApproved\nExecuting\nDone",
+      "default": "Draft",
+      "in_list_view": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "assigned_to",
+      "fieldtype": "Link",
+      "label": "Assigned To",
+      "options": "User",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_workflow",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "created_date",
+      "fieldtype": "Date",
+      "label": "Created Date",
+      "default": "Today"
+    },
+    {
+      "fieldname": "approved_date",
+      "fieldtype": "Date",
+      "label": "Approved Date"
+    },
+    {
+      "fieldname": "completed_date",
+      "fieldtype": "Date",
+      "label": "Completed Date"
+    },
+    {
+      "fieldname": "section_notes",
+      "fieldtype": "Section Break",
+      "label": "Notes"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text Editor",
+      "label": "Notes"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "issingle": 0,
+  "istable": 0,
+  "links": [],
+  "modified": "2026-04-06 00:00:00",
+  "modified_by": "Administrator",
+  "module": "Growth Engine",
+  "name": "Scaling Brief",
+  "naming_rule": "By \"Naming Series\" field",
+  "owner": "Administrator",
+  "permissions": [
+    {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1},
+    {"role": "Marketing User", "read": 1, "write": 1, "create": 1}
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "title_field": "campaign_name",
+  "track_changes": 1
+}
